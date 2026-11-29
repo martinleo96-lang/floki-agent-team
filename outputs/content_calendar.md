@@ -1,6 +1,6 @@
 # FLOKI agent team — content calendar (auto-generated)
 
-_Generated 2026-11-29T06:12:23 · 49 items · 209 planned slots over 30 days_
+_Generated 2026-11-29T20:04:25 · 49 items · 209 planned slots over 30 days_
 
 ## 2026-11-29
 - `08:30 UTC` ✅ **x/post** (TRANSPARENCY) by SKALD — Transparency is uncomfortable. That's the point. Venus Core Markets integration is still pending a governance 
