@@ -1,6 +1,6 @@
 # FLOKI agent team — content calendar (auto-generated)
 
-_Generated 2026-12-17T05:00:09 · 49 items · 210 planned slots over 30 days_
+_Generated 2026-12-17T12:35:10 · 49 items · 210 planned slots over 30 days_
 
 ## 2026-12-17
 - `08:30 UTC` ✅ **x/post** (EDUCATION) by SKALD — No project needs you to buy before you understand it. What you can control: position size, research time, and 
