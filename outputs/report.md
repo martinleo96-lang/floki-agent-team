@@ -1,6 +1,6 @@
 # METRA weekly report — FLOKI agent team
 
-_2027-01-01T05:50:17 · cycle 27 · projection model, not live analytics_
+_2027-01-01T14:40:16 · cycle 27 · projection model, not live analytics_
 
 ## Funnel
 
