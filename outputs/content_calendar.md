@@ -1,6 +1,6 @@
 # FLOKI agent team — content calendar (auto-generated)
 
-_Generated 2027-01-02T05:17:05 · 49 items · 209 planned slots over 30 days_
+_Generated 2027-01-02T13:13:45 · 49 items · 209 planned slots over 30 days_
 
 ## 2027-01-02
 - `08:30 UTC` ✅ **x/post** (COMMERCE_PAYMENTS) by SKALD — Utility has a boring test: can you do something with it besides wait? That's how a ticker becomes a tool. Spen
